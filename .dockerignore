@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+.env.backup
+.env.production
+node_modules
+vendor
+storage/logs/*.log
+tests
